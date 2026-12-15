@@ -1,0 +1,6 @@
+{
+  "name": "EmberRoot 3D — Mô phỏng Thiết bị Cảnh báo Cháy ngầm Than bùn",
+  "description": "Ứng dụng mô phỏng 3D tương tác và thực tế ảo thiết bị cảnh báo sớm cháy ngầm than bùn EmberRoot V2.1 trong rừng tràm U Minh, hỗ trợ tháo lắp chi tiết từng linh kiện và mô phỏng nắng thường, cháy than bùn, cháy lớn và ngập lũ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
